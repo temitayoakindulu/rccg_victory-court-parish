@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Register your interest in volunteering with RCCG Victory Court.">
+  <title>Volunteer Interest Form | RCCG Victory Court</title>
+</head>
+<body>
+<header>
+  <a href="../index.html"><img src="../images/logo.png" alt="RCCG Victory Court emblem" width="56" height="56"></a>
+  <h1>Get Involved at Victory Court</h1>
+  <nav aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../about.html">About us</a></li><li><a href="../services.html">Ministries and services</a></li><li><a href="../blog.html">News and reflections</a></li><li><a href="../contact.html">Contact</a></li><li><a href="application.html" aria-current="page">Get involved</a></li></ul></nav>
+</header>
+<main>
+  <p><a href="../index.html">Home</a> / Get involved</p>
+  <section>
+    <h2>Volunteer interest form</h2>
+    <p>Use this sample form to indicate the kind of church service you are interested in. It is a learning demonstration and does not transmit or save information.</p>
+    <form action="#application-note" method="get">
+      <fieldset>
+        <legend>About you</legend>
+        <p><label for="applicant-name">Full name</label><br><input type="text" id="applicant-name" name="applicant_name" autocomplete="name" required minlength="2"></p>
+        <p><label for="applicant-email">Email address</label><br><input type="email" id="applicant-email" name="applicant_email" autocomplete="email" required></p>
+        <p><label for="applicant-phone">Telephone number</label><br><input type="tel" id="applicant-phone" name="applicant_phone" autocomplete="tel" required pattern="[0-9+() -]{7,20}"></p>
+      </fieldset>
+      <fieldset>
+        <legend>Area of interest</legend>
+        <p><label for="area">Select a ministry area</label><br><select id="area" name="area" required><option value="">Choose an area</option><option value="worship">Prayer and worship</option><option value="children">Children and families</option><option value="youth">Youth and young adults</option><option value="community">Community care</option><option value="other">Other</option></select></p>
+        <p>Have you volunteered in a church or community group before?</p>
+        <p><input type="radio" id="previous-yes" name="previous_experience" value="yes" required><label for="previous-yes">Yes</label></p>
+        <p><input type="radio" id="previous-no" name="previous_experience" value="no"><label for="previous-no">No</label></p>
+        <p><input type="checkbox" id="confirm" name="confirm" value="yes" required><label for="confirm">I understand that this is an expression of interest, not a confirmed appointment.</label></p>
+        <p><label for="about-interest">Tell us briefly why you are interested</label><br><textarea id="about-interest" name="about_interest" rows="5" cols="40" required minlength="10" maxlength="800"></textarea></p>
+      </fieldset>
+      <p><button type="submit">Send interest form</button></p>
+    </form>
+    <p id="application-note"><small>Do not enter passwords, financial details or other confidential information. A real application process should use a secure, approved system.</small></p>
+  </section>
+</main>
+<footer><p>RCCG Victory Court · Ibadan, Oyo State</p><p><a href="../contact.html">Contact the church</a> · <a href="../index.html">Return home</a></p></footer>
+</body>
+</html>

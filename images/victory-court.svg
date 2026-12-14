@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Church community illustration</title>
+  <desc id="desc">A simple illustration of a church building with a cross, trees and people gathered together.</desc>
+  <rect width="900" height="420" fill="#f4f0e6"/>
+  <circle cx="735" cy="92" r="48" fill="#e6b85c"/>
+  <path d="M0 330 Q220 280 440 330 T900 320 V420 H0Z" fill="#c9d8c0"/>
+  <rect x="285" y="175" width="330" height="180" fill="#fff" stroke="#405b45" stroke-width="7"/>
+  <path d="M255 180 L450 55 L645 180Z" fill="#7b4b35" stroke="#405b45" stroke-width="7"/>
+  <rect x="420" y="95" width="60" height="75" fill="#f4f0e6"/>
+  <path d="M450 65 V130 M425 88 H475" stroke="#405b45" stroke-width="10" stroke-linecap="round"/>
+  <rect x="420" y="250" width="60" height="105" rx="28" fill="#b87b43"/>
+  <rect x="325" y="220" width="55" height="65" fill="#b9d5df" stroke="#405b45" stroke-width="5"/>
+  <rect x="520" y="220" width="55" height="65" fill="#b9d5df" stroke="#405b45" stroke-width="5"/>
+  <path d="M90 330 V210 M55 245 Q90 170 125 245Z M810 330 V205 M770 245 Q810 160 850 245Z" stroke="#496b4c" stroke-width="12" fill="#789b6e"/>
+  <g fill="#405b45"><circle cx="185" cy="320" r="17"/><circle cx="225" cy="305" r="17"/><circle cx="680" cy="315" r="17"/></g>
+  <g stroke="#405b45" stroke-width="9" stroke-linecap="round"><path d="M185 340 V385 M225 325 V375 M680 335 V385"/><path d="M185 355 L160 375 M185 355 L210 375 M225 340 L205 360 M225 340 L250 360 M680 350 L655 370 M680 350 L705 370"/></g>
+</svg>

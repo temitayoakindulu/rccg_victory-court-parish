@@ -1,0 +1,14 @@
+W3C NU HTML CHECKER STATUS
+
+The six HTML documents are included in this project:
+- index.html
+- about.html
+- services.html
+- blog.html
+- contact.html
+- pages/application.html
+
+Local review: HTML files were parsed and relative navigation/image paths and fragment links were checked. Browser screenshots link will be shared as googledrive link upon submission.
+
+W3C status:VERIFIED.. I have successsfully verified all pages.
+
